@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>DM-Studio by Directmusic | Technik</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container" aria-label="Hauptnavigation">
+        <a class="nav__brand" href="index.html">DM-Studio<span>by Directmusic</span></a>
+        <button class="nav__toggle" type="button" aria-label="Menue oeffnen" aria-controls="site-menu" aria-expanded="false">
+          <span></span>
+        </button>
+        <div class="nav__links" id="site-menu">
+          <a href="index.html">Home</a>
+          <a href="leistungen.html">Leistungen</a>
+          <a href="technik.html" aria-current="page">Technik</a>
+          <a href="about.html">Über uns</a>
+          <a href="referenzen.html">Referenzen</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero hero--compact container">
+        <picture class="section-banner">
+          <source srcset="assets/photos/synth_21x9.webp" type="image/webp">
+          <img src="assets/photos/synth_21x9.jpg" alt="Synthesizer und Studio-Equipment" loading="lazy" decoding="async">
+        </picture>
+        <div class="hero__content">
+          <p class="eyebrow">Technik</p>
+          <h1>Technik, die dem Workflow dient.</h1>
+          <p class="lead">Kurz, klar und praxisnah: entscheidend ist nicht die Menge an Gear, sondern wie sauber Aufnahmen, Editing, Mix und Deliverables ineinandergreifen.</p>
+          <div class="hero__actions">
+            <a class="btn" href="#kontakt">Studio anfragen</a>
+            <a class="btn btn--secondary" href="referenzen.html">Referenzen ansehen</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="tech-summary surface">
+          <div>
+            <p class="eyebrow">Technik-Zusammenfassung</p>
+            <h2>Setup für Recording, Post und Delivery.</h2>
+          </div>
+          <ul class="tech-summary__list">
+            <li><strong>DAWs:</strong> Cubase Pro 15, Reaper</li>
+            <li><strong>Video:</strong> DaVinci Resolve Studio</li>
+            <li><strong>Libraries/Scoring (Auswahl):</strong> NI Komplete, VSL, Spitfire (Albion One), Symphobia, Choir</li>
+            <li><strong>Recording/I/O:</strong> UA Apollo Twin + Mehrkanal-Setup (ADAT-Erweiterung)</li>
+            <li><strong>Monitoring & Control:</strong> verschiedene Abhören + SSL UF-8 + Stream Deck</li>
+            <li><strong>Recording:</strong> Vocal/Sprecher-Fokus, Stereo-Techniken (z.B. ORTF), breites Mikro-Setup</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="tech-accordion surface">
+          <button class="accordion-toggle" type="button" aria-expanded="false" aria-controls="technik-details" data-accordion-toggle>
+            <span>Details anzeigen</span>
+            <span aria-hidden="true"></span>
+          </button>
+          <div class="accordion-panel" id="technik-details" data-accordion-panel hidden>
+            <div class="accordion-grid">
+              <article>
+                <h2>Workflow (DAW/Video/AI lokal)</h2>
+                <p>Cubase Pro 15 und Reaper für Recording, Editing, Mix und Mastering; DaVinci Resolve Studio für Video-Kontext und Abstimmung. Lokale AI-Workflows werden dort eingesetzt, wo sie Editing, Vorbereitung oder Analyse sinnvoll unterstützen.</p>
+              </article>
+              <article>
+                <h2>Instrumente & Libraries</h2>
+                <p>Auswahl: VSL, Albion One, Symphobia, Eric Whitacre Choir, Nexus, Stylus RMX, EZdrummer/EZbass, NI Komplete.</p>
+              </article>
+              <article>
+                <h2>Interfaces & I/O</h2>
+                <p>UA Apollo Twin, Behringer UMC1820 und ADA8000 ADAT für flexible Aufnahme- und Mehrkanal-Setups.</p>
+              </article>
+              <article>
+                <h2>Monitoring</h2>
+                <p>ADAM, KRK Rokit, Monkey Banana und Denon, je nach Setup und Aufgabe.</p>
+              </article>
+              <article>
+                <h2>Controller/Bedienung</h2>
+                <p>SSL UF-8 und Stream Deck für schnelle, wiederholbare Workflows und saubere Session-Bedienung.</p>
+              </article>
+              <article>
+                <h2>Outboard/Hardware</h2>
+                <p>MindPrint DTC, t.c. electronic M-One und Hughes & Kettner Amp, dezent eingesetzt, wenn es dem Ergebnis dient.</p>
+              </article>
+              <article>
+                <h2>Hardware-Instrumente</h2>
+                <p>DX7, JV-2080 (4 Exp.), MU80, Minibrute 2, P-225, E-Drum Kit; Gitarren.</p>
+              </article>
+              <article>
+                <h2>Mikrofone</h2>
+                <p>Auswahl: Rode, Shure, Sennheiser, Lewitt, Neumann, Gefell plus Klein- und Großmembran-Setups.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="tech-note">
+          <p>Entscheidend ist nicht die Menge an Gear, sondern der Workflow: saubere Aufnahmen, klare Edit-Prozesse, konsistente Lautheit und zuverlässige Lieferformate – passend für Werbung, Film/TV, Sync und Games.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="kontakt">
+      <div class="footer__inner container">
+        <div>
+          <strong>DM-Studio by Directmusic</strong>
+          <p>Post-Production, Mixing, Mastering, Vocal/Sprecher-Recordings, Arrangement, Komposition und Audio-Restauration.</p>
+        </div>
+        <div class="footer__links">
+          <a href="#">Impressum</a>
+          <a href="#">Datenschutz</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

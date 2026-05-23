@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>DM-Studio by Directmusic | Home</title>
+    <link rel="preload" as="image" href="assets/photos/hero_21x9.webp" type="image/webp" fetchpriority="high">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container" aria-label="Hauptnavigation">
+        <a class="nav__brand" href="index.html">DM-Studio<span>by Directmusic</span></a>
+        <button class="nav__toggle" type="button" aria-label="Menue oeffnen" aria-controls="site-menu" aria-expanded="false">
+          <span></span>
+        </button>
+        <div class="nav__links" id="site-menu">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="leistungen.html">Leistungen</a>
+          <a href="technik.html">Technik</a>
+          <a href="about.html">Über uns</a>
+          <a href="referenzen.html">Referenzen</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero hero--image container">
+        <picture class="hero__media">
+          <source srcset="assets/photos/hero_21x9.webp" type="image/webp">
+          <img src="assets/photos/hero_21x9.jpg" alt="Regieraum im DM-Studio" fetchpriority="high" decoding="async">
+        </picture>
+        <div class="hero__content">
+          <p class="eyebrow">Audio-Postproduktion, Mix und Mastering</p>
+          <h1>DM-Studio by Directmusic – Sound für Agenturen, Film/TV, Sync & Gaming.</h1>
+          <p class="lead">Audio-Postproduktion, Mixing/Mastering und Vocal-Recordings – zuverlässig, sendefähig, terminsicher.</p>
+          <div class="hero__proof" aria-label="Kurzprofil">
+            <span>30+ Jahre Praxis</span>
+            <span>Studio · Live · Post</span>
+            <span>Werbung/Film · Sync · Gaming</span>
+          </div>
+          <div class="hero__actions">
+            <a class="btn" href="#anfrage">Projekt anfragen</a>
+            <a class="btn btn--secondary" href="mailto:music@directmusic.at">music@directmusic.at</a>
+            <a class="btn btn--secondary" href="tel:+436643044949">+43 664 3044949</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="placeholder-band container">
+        <div class="grid placeholder-grid">
+          <article class="card">
+            <h2>Post-Production & Mixing</h2>
+            <p>Sounddesign, Sprachbearbeitung, Mixes und Versionen für Werbeagenturen, Film/TV, Sync und Gaming. Du bekommst Audio, das im Kontext funktioniert und terminsicher geliefert wird.</p>
+          </article>
+          <article class="card">
+            <h2>Mastering & Restauration</h2>
+            <p>Mastering für saubere Veröffentlichungen, technische Vorgaben und konsistente Lautheit. Dazu Audio-Restauration, wenn vorhandenes Material gerettet, entrauscht oder verständlicher gemacht werden soll.</p>
+          </article>
+          <article class="card">
+            <h2>Vocals/Sprecher & Komposition</h2>
+            <p>Vocal- und Sprecher-Recordings, Arrangement und Komposition für Projekte mit klarer Dramaturgie. Keine Band- oder Drum-Recordings, weil der Raum dafür bewusst nicht ausgelegt ist.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="grid grid--2">
+          <article class="card">
+            <p class="eyebrow">Proof</p>
+            <h2>Erfahrung, die du im Ablauf merkst.</h2>
+            <p>DM-Studio by Directmusic verbindet über 30 Jahre Audio-Praxis mit Erfahrung in Studio, Live und Post-Production sowie Background in Gaming. Referenzen und Kunden werden auf Wunsch anonymisiert besprochen, ohne erfundene Namen oder leere Logos.</p>
+          </article>
+          <article class="card">
+            <p class="eyebrow">Preis</p>
+            <h2>Transparent als Richtwert.</h2>
+            <p>Als Orientierung gilt 60 €/h inkl. MwSt. Je nach Umfang, Deadlines, Nutzungsform und Lieferformat bekommst du ein konkretes Angebot, bevor wir starten.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container" id="anfrage">
+        <div class="contact-panel surface">
+          <div>
+            <p class="eyebrow">Projekt anfragen</p>
+            <h2>Erzähl kurz, was du brauchst.</h2>
+            <p>Schick ein paar Eckdaten zu deinem Projekt, Timing und gewünschtem Ergebnis. Für direkte Abstimmung erreichst du uns auch per Mail oder Telefon.</p>
+            <div class="contact-links">
+              <a href="mailto:music@directmusic.at">music@directmusic.at</a>
+              <a href="tel:+436643044949">+43 664 3044949</a>
+            </div>
+            <div class="mapBlock">
+              <button class="mapToggle" type="button" aria-expanded="false" aria-controls="mapFrame">
+                Anfahrt (Karte laden)
+              </button>
+
+              <div id="mapFrame" class="mapPanel" hidden>
+                <p class="mapNote">
+                  Hinweis: Beim Laden der Karte werden Daten an Google übertragen.
+                </p>
+
+                <div class="mapWrap">
+                  <iframe
+                    data-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d10880.453013344088!2d15.42820841445229!3d47.0183819352117!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x476fb55b7d06f4cf%3A0xc97a53657da1349a!2sSchubertgasse%2023%2C%208055%20Seiersberg!5e0!3m2!1sde!2sat!4v1779518822489!5m2!1sde!2sat"
+                    width="600" height="450" style="border:0;"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Google Maps – Schubertgasse 23, 8055 Seiersberg-Pirka"
+                  ></iframe>
+                </div>
+              </div>
+            </div>
+          </div>
+          <form class="inquiry-form" action="mailto:music@directmusic.at" method="post" enctype="text/plain">
+            <label>
+              Name
+              <input name="Name" type="text" autocomplete="name" required>
+            </label>
+            <label>
+              E-Mail
+              <input name="E-Mail" type="email" autocomplete="email" required>
+            </label>
+            <label>
+              Projektart
+              <select name="Projektart" required>
+                <option value="">Bitte auswählen</option>
+                <option value="Post-Production">Post-Production</option>
+                <option value="Mixing">Mixing</option>
+                <option value="Mastering">Mastering</option>
+                <option value="Vocal/Sprecher">Vocal/Sprecher</option>
+                <option value="Arrangement/Komposition">Arrangement/Komposition</option>
+                <option value="Restauration">Restauration</option>
+                <option value="Sonstiges">Sonstiges</option>
+              </select>
+            </label>
+            <label>
+              Projekt
+              <textarea name="Projekt" rows="5" placeholder="Worum geht es, bis wann brauchst du es, und welches Ergebnis soll am Ende vorliegen?" required></textarea>
+            </label>
+            <label>
+              Deadline/Terminwunsch
+              <input name="Deadline/Terminwunsch" type="text" autocomplete="off">
+            </label>
+            <label>
+              Budgetrahmen
+              <select name="Budgetrahmen">
+                <option value="">Optional auswählen</option>
+                <option value="<300">&lt;300</option>
+                <option value="300-800">300–800</option>
+                <option value="800-2000">800–2000</option>
+                <option value="2000+">2000+</option>
+                <option value="unklar">unklar</option>
+              </select>
+            </label>
+            <button class="btn" type="submit">Projekt anfragen</button>
+            <p class="form-status" role="status" aria-live="polite" hidden>Danke – ich melde mich i.d.R. innerhalb 24–48h.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="kontakt">
+      <div class="footer__inner container">
+        <div>
+          <strong>DM-Studio by Directmusic</strong>
+          <p>Post-Production, Mixing, Mastering, Recordings, Arrangement, Komposition und Audio-Restauration.</p>
+        </div>
+        <div class="footer__links">
+          <a href="#">Impressum</a>
+          <a href="#">Datenschutz</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
